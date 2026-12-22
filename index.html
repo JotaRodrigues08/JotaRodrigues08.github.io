@@ -26,7 +26,7 @@ table{width:100%;border-collapse:collapse;background:var(--card);border:1px soli
 th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--acc)}
 footer{margin-top:48px;color:var(--mut);font-size:.92rem;border-top:1px solid var(--line);padding-top:18px}
 @media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{width:130px;height:130px}h1{font-size:2.1rem}nav{justify-content:flex-start}}
-</style>
+.banner{width:100%;border-radius:20px;border:1px solid var(--line);margin-top:22px;display:block}.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px;display:block}</style>
 </head>
 <body><div class="wrap">
 <nav><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#stack">Stack</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
@@ -51,18 +51,18 @@ footer{margin-top:48px;color:var(--mut);font-size:.92rem;border-top:1px solid va
 </section>
 
 <section id="projetos"><h2>Projetos</h2><div class="grid">
-<article class="card"><h3>🛡️ Projeto Guardian</h3>
+<article class="card"><img src="assets/guardian.webp" alt="Ilustração do ERP Guardian"><h3>🛡️ Projeto Guardian</h3>
 <p><strong>Problema:</strong> como modelar e validar um ERP completo sem expor dado real?</p>
 <p>ERP sintético de uma distribuidora fictícia de EPI em SQL Server: 60 tabelas, 645 colunas, cadeia comercial, logística e financeira completa, com Contas a Receber no centro. Scripts T-SQL com seed fixa, catálogo e relacionamentos documentados.</p>
 <p><span class="tag">SQL Server</span><span class="tag">T-SQL</span><span class="tag">Modelagem</span><span class="tag">Validação</span></p>
 <p><a href="https://github.com/JotaRodrigues08/Projeto_Guardian">Ver no GitHub →</a> · <a href="https://github.com/JotaRodrigues08/Projeto_Guardian/blob/main/README.en.md">README in English</a></p></article>
 
-<article class="card"><h3>📊 Guardian — BI de Análise Operacional</h3>
+<article class="card"><img src="assets/guardian-bi.webp" alt="Ilustração de dashboard de BI"><h3>📊 Guardian — BI de Análise Operacional</h3>
 <p><em>Em construção.</em></p>
 <p>Camada analítica sobre o Guardian: inventário do banco, views <code>d_*</code> (dimensões) e <code>f_*</code> (fatos) com grão declarado e totais reconciliados, e um Power BI operacional carregando só as views — vendas, pedidos e contas a receber.</p>
 <p><span class="tag">Views SQL</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Modelo dimensional</span></p></article>
 
-<article class="card"><h3>🔜 Próximo projeto: DRE — Case de Controladoria</h3>
+<article class="card"><img src="assets/dre.webp" alt="Ilustração de gráfico waterfall da DRE"><h3>🔜 Próximo projeto: DRE — Case de Controladoria</h3>
 <p><em>Em andamento.</em> Demonstração do Resultado do Exercício em Power BI: estrutura da DRE, medidas de receita, custos, despesas e resultado, com leitura gerencial para controladoria.</p>
 <p class="tags"><span>Power BI</span><span>DAX</span><span>Modelagem</span></p></article>
 </div></section>
