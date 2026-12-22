@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julio Rodrigues — Analista de BI e Dados</title>
+<meta name="description" content="Portfólio pessoal de Julio Rodrigues: Power BI, SQL Server e Databricks. Projetos autorais com dados sintéticos, documentação e código aberto.">
+<style>
+:root{--bg:#0b1220;--card:#111c31;--line:#223354;--txt:#eef3ff;--mut:#a9b8d6;--acc:#38bdf8;--acc2:#a78bfa}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1d2f57,transparent),var(--bg);color:var(--txt);line-height:1.6}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1020px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;font-size:.95rem}
+.hero{display:grid;grid-template-columns:170px 1fr;gap:28px;align-items:center;padding:44px 0 28px}
+.hero img{width:170px;height:170px;object-fit:cover;border-radius:24px;border:2px solid var(--line)}
+h1{font-size:2.6rem;line-height:1.1;margin:0 0 8px}.sub{font-size:1.2rem;color:var(--acc);margin:0 0 10px}
+.meta{color:var(--mut)} .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--txt);padding:10px 16px;border-radius:999px}
+.btn.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#08111f;font-weight:700;border:0}
+section{margin-top:38px}h2{font-size:1.55rem;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px}.tag{display:inline-block;font-size:.8rem;color:var(--acc);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin:2px 4px 2px 0}
+.note{border-left:3px solid var(--acc);padding:6px 14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--acc)}
+footer{margin-top:48px;color:var(--mut);font-size:.92rem;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{width:130px;height:130px}h1{font-size:2.1rem}nav{justify-content:flex-start}}
+</style>
+</head>
+<body><div class="wrap">
+<nav><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#stack">Stack</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
+
+<header class="hero">
+<img src="https://github.com/JotaRodrigues08.png" alt="Foto de Julio Rodrigues">
+<div>
+<h1>Julio Rodrigues</h1>
+<p class="sub">Analista de BI e Dados — Power BI • SQL Server • Databricks</p>
+<p class="meta">📍 Guarulhos/SP, Brasil · 🎓 MBA em BI &amp; Analytics 360</p>
+<p>Transformo base bruta em decisão: modelo, valido e apresento. Aqui estão meus projetos pessoais de portfólio — autorais, com dados sintéticos, documentação e código aberto para estudo.</p>
+<div class="btns">
+<a class="btn primary" href="#projetos">Ver projetos</a>
+<a class="btn" href="https://github.com/JotaRodrigues08">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/jrodrigues08-analista-de-dados-intelig%C3%AAncia-de-vendas/">LinkedIn</a>
+</div></div>
+</header>
+
+<section id="sobre"><h2>Sobre</h2>
+<p>Atuo na área de dados com BI corporativo e governança, e construo em público minha evolução de BI para <strong>engenharia de dados</strong>: arquitetura em camadas medalhão (bronze, prata e ouro) no Databricks, atualização contínua em Power BI, modelagem e DAX, e aprofundamento em SQL para análise e validação de dados.</p>
+<p class="note">Este portfólio é 100% pessoal: nenhum código ou dado de empresa é publicado aqui. Todos os projetos usam dados sintéticos.</p>
+</section>
+
+<section id="projetos"><h2>Projetos</h2><div class="grid">
+<article class="card"><h3>🛡️ Projeto Guardian</h3>
+<p><strong>Problema:</strong> como modelar e validar um ERP completo sem expor dado real?</p>
+<p>ERP sintético de uma distribuidora fictícia de EPI em SQL Server: 60 tabelas, 645 colunas, cadeia comercial, logística e financeira completa, com Contas a Receber no centro. Scripts T-SQL com seed fixa, catálogo e relacionamentos documentados.</p>
+<p><span class="tag">SQL Server</span><span class="tag">T-SQL</span><span class="tag">Modelagem</span><span class="tag">Validação</span></p>
+<p><a href="https://github.com/JotaRodrigues08/Projeto_Guardian">Ver no GitHub →</a> · <a href="https://github.com/JotaRodrigues08/Projeto_Guardian/blob/main/README.en.md">README in English</a></p></article>
+
+<article class="card"><h3>📊 Guardian — BI de Análise Operacional</h3>
+<p><em>Em construção.</em></p>
+<p>Camada analítica sobre o Guardian: inventário do banco, views <code>d_*</code> (dimensões) e <code>f_*</code> (fatos) com grão declarado e totais reconciliados, e um Power BI operacional carregando só as views — vendas, pedidos e contas a receber.</p>
+<p><span class="tag">Views SQL</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Modelo dimensional</span></p></article>
+
+<article class="card"><h3>🔜 Próximos projetos</h3>
+<p>Case de cenários de BI (preço × quantidade × receita), Curva ABC de lucro e novos estudos de dados — publicados aqui conforme forem construídos, sem promessa antes da entrega.</p></article>
+</div></section>
+
+<section id="stack"><h2>Stack</h2><div class="grid">
+<div class="card"><h3>BI e visualização</h3><p>Power BI · DAX · Power Query · modelagem dimensional · Excel · Power Automate</p></div>
+<div class="card"><h3>Banco de dados</h3><p>SQL Server · T-SQL · modelagem e validação de dados · qualidade de dados</p></div>
+<div class="card"><h3>Engenharia de dados <small>(em evolução)</small></h3><p>Databricks · Delta Lake · PySpark · arquitetura medalhão</p></div>
+<div class="card"><h3>Ferramentas e práticas</h3><p>Git · GitHub · documentação técnica · PBIP/TMDL e CI/CD em Power BI <em>(em estudo)</em> · Microsoft Fabric <em>(em estudo)</em></p></div>
+</div></section>
+
+<section id="formacao"><h2>Formação e estudos</h2>
+<table><tr><th>Formação</th><th>Instituição</th><th>Status</th></tr>
+<tr><td>MBA em BI &amp; Analytics 360</td><td>Unifatec (cursado na Xperiun)</td><td>Concluído em 2026</td></tr>
+<tr><td>PL-300 — Power BI Data Analyst</td><td>Microsoft</td><td>Em preparação</td></tr>
+<tr><td>Trilha Databricks — Data Engineer Associate</td><td>Databricks</td><td>Em curso</td></tr></table>
+</section>
+
+<section id="contato"><h2>Contato</h2>
+<p>💼 <a href="https://www.linkedin.com/in/jrodrigues08-analista-de-dados-intelig%C3%AAncia-de-vendas/">LinkedIn — Julio Rodrigues</a><br>
+🐙 <a href="https://github.com/JotaRodrigues08">GitHub — @JotaRodrigues08</a></p>
+</section>
+
+<footer>Projetos autorais de <strong>Julio Rodrigues</strong> · © 2026 Julio Rodrigues · Dados sempre sintéticos; código sob licença MIT nos repositórios indicados.</footer>
+</div></body></html>
